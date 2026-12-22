@@ -2,7 +2,7 @@
 
 I build data pipelines and machine learning systems, and I care about the data quality and reliability around them. I'm based in Montréal and work in English and French.
 
-- 🎓 MEng in Quality Systems Engineering, Concordia University (December 2026)
+- 🎓 MEng in Quality Systems Engineering, Concordia University (completed December 2026)
 - 🎓 BSc in Computer Science, Al Akhawayn University (2025)
 - 🔎 Looking for roles in data engineering and analytics, ML/AI engineering, full stack development and site reliability
 
