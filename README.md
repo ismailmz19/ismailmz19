@@ -4,7 +4,7 @@ I build data pipelines and machine learning systems, and I care about the data q
 
 - 🎓 MEng in Quality Systems Engineering, Concordia University (completed December 2026)
 - 🎓 BSc in Computer Science, Al Akhawayn University (2025)
-- 🌐 Website: [ismailmz19.github.io](https://ismailmz19.github.io)
+- 🌐 Website: [ismail-mzouri.pages.dev](https://ismail-mzouri.pages.dev)
 - 🔎 Looking for roles in data engineering and analytics, ML/AI engineering, full stack development and site reliability
 
 ## Featured projects
