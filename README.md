@@ -11,10 +11,10 @@ I build data pipelines and machine learning systems, and I care about the data q
 | Project | What it is | Stack |
 |---|---|---|
 | [Montreal contracts audit analytics](https://github.com/ismailmz19/montreal-contracts-audit-analytics) | Pipeline that loads Montréal public contracts open data, models it as a star schema and flags audit risks such as contract splitting, with data quality tests | Python, PostgreSQL, dbt, Docker, GitHub Actions |
-| [Inbox triage and response helper](https://github.com/ismailmz19/Input_Triage_and_Response_Helper) | Email classifier on the Enron corpus with weak supervision, drift monitoring, continual learning and active learning | Python, PyTorch, scikit-learn |
+| [Inbox triage and response helper](https://github.com/ismailmz19/inbox-triage-response-helper) | Email classifier on the Enron corpus with weak supervision, drift monitoring, continual learning and active learning | Python, PyTorch, scikit-learn |
 | [Adversarial robustness of TAM](https://github.com/ismailmz19/TAM-Adversarial-Robustness-GAD) | Research project: a relation camouflage attack and a Jaccard defense for graph anomaly detection, tested on 4 datasets | Python, PyTorch |
 | [Fraud detection risk analysis](https://github.com/ismailmz19/fraud-risk-analysis) | Decision analysis comparing three fraud detection deployment strategies, with losses taken from real transaction amounts | Python, XGBoost, scikit-learn |
-| [Orbitium](https://github.com/ismailmz19/match) | Capstone: visual workflow orchestrator where each pipeline step runs in its own Docker container, in any of 6 languages | TypeScript, React, FastAPI, Go, Docker |
+| [Orbitium](https://github.com/ismailmz19/orbitium) | Capstone: visual workflow orchestrator where each pipeline step runs in its own Docker container, in any of 6 languages | TypeScript, React, FastAPI, Go, Docker |
 
 ## Tools I use
 
